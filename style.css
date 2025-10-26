@@ -1,0 +1,371 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    user-select: none;
+    text-decoration: none;
+}
+.left{
+     width: 20%;
+    height: 100%;
+     position: sticky;
+  top: 0;
+    
+}
+.img img{
+border-radius: 10px;
+margin: 20px 10px;
+}
+.text h2{
+    text-transform: uppercase;
+    margin: 10px ;
+    color: black;
+}
+.text p{
+    margin: 10px ;
+    color: rgb(162, 156, 156);
+}
+.icons a:nth-child(1){
+    color: rgb(14, 107, 76);
+}
+.icons a:nth-child(1):hover{
+    color: black;
+}
+.icons a {
+    display: block;
+    margin: 10px 7px ;
+    color: black;
+    font-size: 25px;
+}
+.icons2 a{
+    margin: 15px 9px;
+}
+.icons i{
+    margin: 7px;
+}
+
+.right{
+    width: 80%;
+    background-color: rgb(227, 227, 227);
+}
+.bg{
+    display: flex;
+}
+.yazi h1{
+
+    font-family: 'Times New Roman', Times, serif;
+    margin: 10px;
+    color: black;
+    font-size: 40px;
+}
+.filter{
+    margin: 20px 10px;
+    font-size: larger;
+}
+.filter a:nth-child(1){
+    width: 20px;
+    padding: 6px;
+    background-color: black;
+    color: white;
+}
+.filter a{
+    width: 20px;
+    padding: 6px;
+    background-color:white;
+    color: black;
+}
+.filter i{
+    margin: 6px;
+}
+/* hr{
+    height: 4px;
+    background-color: gray;
+} */
+ .bottom{
+    width: 97%;
+    height: 4px;
+    background-color: gray;
+    margin: auto;
+ }
+ .sekil1 {
+width: 400px;
+height: 410px;
+margin-bottom: 20px;
+background-color: white;
+cursor: pointer;
+border-radius: 10px;
+ }
+
+ .sekiller{
+    display: flex;
+    width: 80%;
+    justify-content: space-between;
+    margin: 20px 140px;
+    flex-wrap: wrap;
+ }
+ .sekiller h4,
+ .sekiller p{
+margin: 5px 10px;
+ }
+ .direction1 span a{
+    font-size: 25px;
+    color: black;
+    margin: 0  10px;
+    transition: all 1s;
+    
+    
+ }
+ .direction {
+    text-align: center;
+ }
+ .direction span a:nth-child(1),
+ .direction span a:hover{
+background-color: black;
+padding: 5px;
+color: white;
+ }
+.copysekil {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 30px 70px;
+}
+.aboutme{
+    margin: 30px ;
+    font-size: larger;
+}
+.aboutme h2{
+    margin-bottom: 20px;
+}
+.tecnicvalskills{
+    margin: 0 30px;
+    font-size: larger;
+}
+.button{
+    margin: 0 30px;
+    padding: 20px;
+
+}
+.faiz1{
+    width: 95%;
+    background-color: gray;
+    padding: 10px;
+    text-align: center;
+}
+.faiz11{
+    width: 85%;
+    background-color: gray;
+    padding: 10px;
+    text-align: center;
+
+}
+.faiz111{
+    width: 80%;
+    background-color: gray;
+    padding: 10px;
+    text-align: center;
+
+}
+.faiz2{
+    width: 5%;
+    background-color: rgb(178, 176, 176);
+}
+.faiz22{
+    width: 15%;
+    background-color: rgb(178, 176, 176);
+}
+.faiz222{
+    width: 20%;
+    background-color: rgb(178, 176, 176);
+}
+.faiz{
+    display: flex;
+    margin-top: 10px;
+}
+.percent p{
+    margin-top: 10px;
+}
+.button{
+    width: 170px;
+    background-color: gray;
+    padding: 10px;
+    margin-top: 20px;
+    color: white;
+}
+.button i{
+    margin: 0 5px;
+}
+.howmuch p{
+
+    margin: 30px ;
+    font-size: 30px;
+}
+.box1,.box2,.box3{
+    width: 400px;
+    height: 470px;
+    
+    border: 2px solid rgb(206, 201, 201);
+    /* margin-bottom: 40px; */
+    margin-bottom: 20px;
+
+}
+span button{
+    margin: 0 25px;
+}
+/* .box1 p{
+    height: 20%;
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+} */
+ .box1 .basic,
+ .box3 .basic{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+ }
+.box1 span p,
+.box2 span p,
+.box3 span p{
+    
+    text-align: center;
+    background-color: white;
+    padding: 20px;
+    color: black;
+}
+ button{
+    width: 100px;
+    padding: 10px;
+    background-color: rgb(137, 236, 236);
+    border: none;
+    position: relative;
+    left: 120px;
+    top: 10px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: black;
+    color: white;
+}
+.box1 .month,
+.box2 .month,
+.box3 .month{
+    margin-top: -10px;
+    color: gray;
+}
+.boxes{
+     display: flex;
+     justify-content: space-around;
+     margin-top: 20px;
+}
+.pro{
+    background-color: rgb(97, 213, 174);
+    color: white;
+    text-align: center;
+    padding: 20px;
+ 
+}
+.me h2{
+    margin: 30px;
+    font-size: xx-large;
+}
+.me{
+    background-color: gray;
+    padding: 10px;
+}
+.newicon{
+    display: flex;
+    justify-content: center;
+}
+.a1,.a2,.a3{
+
+background-color: rgb(85, 84, 84);
+padding:25px 130px;
+text-align: center;
+}
+.a2{
+    background-color: rgb(97, 213, 174);
+}
+.newicon p{
+    color: white;
+}
+.newicon i{
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.hrs{
+width: 90%;
+    margin: 20px auto;
+}
+.input1 h3{
+    margin: 0 30px;
+}
+.input1 input{
+    width: 93%;
+    padding: 10px;
+    margin: 10px 30px;
+}
+.sendmessage{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    width: 150px;
+    margin: 10px 30px;
+}
+.sendmessage i{
+    margin: 0 10px;
+}
+.footers{
+display: flex;
+justify-content: space-around;
+gap: 30px;
+    background-color: rgb(55, 55, 55);
+    color: white;
+    padding: 20px;
+}
+.son h2,
+.son p{
+    padding: 10px 30px;
+}
+.son p{
+    width: 54ch;
+}
+.cut{
+    display: block;
+}
+.popular a{
+width: 20px;
+background-color: gray;
+    color: black;
+padding: 5px;
+
+}
+.popular h2{
+    margin-bottom: 10px;
+}
+.images2,.images3{
+    display: flex;
+    margin-bottom: 25px;
+gap: 8px;
+}
+
+.images3{
+    margin-top: 10px;
+}
+.bottom2{
+    width: 260px;
+    height: 4px;
+  
+    background-color: white;
+    margin: auto;
+ }
+ .sonfooter{
+    width: 100%;
+    color: white;
+    background-color: black;
+    padding: 30px;
+    text-align: center;
+ }
